@@ -3,408 +3,406 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CHOO 이력서</title>
-<meta name="description" content="기업은행·광주은행 펀드 시스템을 8년간 개발·운영한 금융권 백엔드 개발자 이력서">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700;800&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<title>CHOO Portfolio</title>
+<meta name="description" content="금융권 펀드 시스템 개발·운영 8년차 백엔드 개발자 포트폴리오">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <style>
 :root{
-  --paper:#f1f4f0;      /* 장부 용지 */
-  --sheet:#fafbf8;
-  --ink:#1c2925;        /* 녹흑 잉크 */
-  --ink-2:#4d5c57;
-  --ink-3:#7c8a85;
-  --rule:#cdd7d0;       /* 장부 괘선 */
-  --teal:#0d6b5c;       /* 개선 후 */
-  --red:#a8322a;        /* 장부 적색, 개선 전 */
-  --lane:#dfe6e1;
+  --bg:#f7f7f5; --surface:#ffffff; --surface-2:#f0f0ec;
+  --text:#16181d; --muted:#5c6270; --faint:#8a909c;
+  --line:#e3e3de; --accent:#1f5eff; --accent-soft:#e6edff;
+  --good:#0f8a5f; --bad:#c2410c;
+  --shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.05);
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --paper:#121a18; --sheet:#18221f;
-    --ink:#e3ebe7; --ink-2:#a9b8b2; --ink-3:#7d8c86;
-    --rule:#2c3a35; --teal:#4cc2a7; --red:#ef7f73; --lane:#22302b;
+    --bg:#0f1115; --surface:#171a20; --surface-2:#1e222a;
+    --text:#ecedf0; --muted:#a3a9b6; --faint:#737a88;
+    --line:#2a2f39; --accent:#7aa2ff; --accent-soft:#1c2645;
+    --good:#4ccf9a; --bad:#ff9a62;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
   }
 }
 :root[data-theme="dark"]{
-  --paper:#121a18; --sheet:#18221f;
-  --ink:#e3ebe7; --ink-2:#a9b8b2; --ink-3:#7d8c86;
-  --rule:#2c3a35; --teal:#4cc2a7; --red:#ef7f73; --lane:#22302b;
+  --bg:#0f1115; --surface:#171a20; --surface-2:#1e222a;
+  --text:#ecedf0; --muted:#a3a9b6; --faint:#737a88;
+  --line:#2a2f39; --accent:#7aa2ff; --accent-soft:#1c2645;
+  --good:#4ccf9a; --bad:#ff9a62;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
 }
-
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{
-  background:var(--paper);color:var(--ink);
-  font-family:"IBM Plex Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
-  font-size:16px;line-height:1.75;word-break:keep-all;
-  font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;
+  background:var(--bg);color:var(--text);
+  font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:16px;line-height:1.7;word-break:keep-all;-webkit-font-smoothing:antialiased;
 }
 a{color:inherit}
-:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 32px}
-.serif{font-family:"Hahmlet",serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
 
-/* 상단 */
-.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 90%,transparent);
-  backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
-.top .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
-.top .name{font-family:"Hahmlet",serif;font-weight:800;font-size:19px;text-decoration:none}
-.top nav{display:flex;gap:22px}
-.top nav a{font-size:14.5px;color:var(--ink-2);text-decoration:none}
-.top nav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
+/* Nav */
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 85%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.logo{font-weight:800;letter-spacing:.04em;text-decoration:none}
+.logo span{color:var(--accent)}
+.links{display:flex;gap:4px;align-items:center}
+.links a{text-decoration:none;color:var(--muted);font-size:14px;font-weight:500;padding:6px 10px;border-radius:8px}
+.links a:hover,.links a.on{color:var(--text);background:var(--surface-2)}
+.theme-btn{border:1px solid var(--line);background:var(--surface);color:var(--text);
+  width:34px;height:34px;border-radius:8px;cursor:pointer;font-size:15px;margin-left:6px}
 
-/* 히어로 */
-.hero{padding:72px 0 56px}
-.who{font-size:16px;color:var(--ink-2)}
-.hero h1{font-family:"Hahmlet",serif;font-weight:800;font-size:clamp(34px,6vw,64px);
-  line-height:1.2;letter-spacing:-.025em;margin-top:14px;max-width:15em}
-.hero .lead{margin-top:22px;font-size:clamp(16px,1.9vw,18px);color:var(--ink-2);max-width:38em}
+/* Hero */
+header.hero{padding:88px 0 64px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:600;color:var(--accent);
+  background:var(--accent-soft);padding:4px 10px;border-radius:999px;margin-bottom:20px}
+.hero h1{font-size:clamp(30px,5.2vw,52px);line-height:1.25;font-weight:800;letter-spacing:-.02em;max-width:820px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{margin-top:20px;font-size:clamp(16px,2vw,19px);color:var(--muted);max-width:680px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.tag{font-size:13px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted)}
 
-/* 배치 실행 그래프 */
-.run{margin-top:48px;background:var(--sheet);border:1px solid var(--rule);border-radius:4px;padding:28px 28px 22px}
-.run figcaption{font-weight:600;font-size:15px}
-.run figcaption span{font-weight:400;color:var(--ink-3)}
-.chart{margin-top:22px;display:grid;grid-template-columns:96px 1fr;column-gap:16px;position:relative}
-.chart .grp{font-size:13.5px;color:var(--ink-2);padding-top:2px}
-.chart .grp b{display:block;color:var(--ink);font-weight:600}
-.track{position:relative;
-  background-image:repeating-linear-gradient(to right,var(--rule) 0 1px,transparent 1px 20%);
-  background-size:100% 100%}
-.track.before{height:30px;margin-bottom:22px}
-.track.after{display:grid;gap:4px;padding:2px 0}
-.bar{display:block;height:100%;transform-origin:left center;border-radius:2px}
-.before .bar{background:var(--red);width:100%;position:relative}
-.before .val{position:absolute;right:8px;top:50%;transform:translateY(-50%);color:var(--sheet);font-size:13px;font-weight:600}
-.after .bar{height:8px;background:var(--teal)}
-.mark{position:absolute;top:-8px;bottom:-8px;left:40%;border-left:2px dashed var(--teal)}
-.mark span{position:absolute;left:8px;top:50%;transform:translateY(-50%);white-space:nowrap;
-  font-size:13px;font-weight:600;color:var(--teal);background:var(--sheet);padding:0 4px}
-.axis{grid-column:2;display:flex;justify-content:space-between;margin-top:8px;font-size:12px;color:var(--ink-3)}
-.recon{margin-top:20px;padding-top:16px;border-top:1px solid var(--rule);display:flex;flex-wrap:wrap;
-  gap:6px 28px;font-size:14px;color:var(--ink-2)}
-.recon .ok{color:var(--teal);font-weight:600}
+/* Metrics */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:56px}
+.metric{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+.metric .num{font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
+.metric .num small{font-size:16px;font-weight:700;color:var(--muted);margin-left:2px}
+.metric .lbl{font-size:13.5px;color:var(--muted);margin-top:6px;line-height:1.5}
 
-@media (prefers-reduced-motion:no-preference){
-  .before .bar{animation:grow 2.6s cubic-bezier(.3,.1,.3,1) .3s both}
-  .after .bar{animation:grow 1.05s cubic-bezier(.3,.1,.3,1) both}
-  .after .bar:nth-child(odd){animation-delay:.35s}
-  .after .bar:nth-child(even){animation-delay:.45s}
-  .mark,.recon .ok{animation:show .4s ease 1.6s both}
-  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-  @keyframes show{from{opacity:0}to{opacity:1}}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Sections */
+section{padding:72px 0;border-top:1px solid var(--line)}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:36px}
+.sec-head .no{font-size:13px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.sec-head h2{font-size:clamp(24px,3.4vw,32px);font-weight:800;letter-spacing:-.02em}
 
-/* 섹션 공통 */
-section{padding:64px 0;border-top:1px solid var(--rule)}
-h2{font-family:"Hahmlet",serif;font-weight:700;font-size:clamp(24px,3.2vw,30px);letter-spacing:-.02em;margin-bottom:28px}
+/* About cards */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:var(--shadow)}
+.card .kicker{font-size:12.5px;font-weight:700;color:var(--faint);letter-spacing:.06em;text-transform:uppercase}
+.card h3{font-size:19px;font-weight:700;margin:8px 0 14px;line-height:1.45}
+.card p{color:var(--muted);font-size:15px}
+.card p + p{margin-top:10px}
+.card .so{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);font-size:14.5px;color:var(--text)}
+.card .so b{color:var(--accent);font-weight:700}
 
-/* 성과 대사표 */
-.ledger{width:100%;border-collapse:collapse;font-size:15px}
-.ledger th{text-align:left;font-weight:500;font-size:13.5px;color:var(--ink-3);padding:0 12px 10px;border-bottom:2px solid var(--ink)}
-.ledger td{padding:16px 12px;border-bottom:1px solid var(--rule);vertical-align:top}
-.ledger th:first-child,.ledger td:first-child{padding-left:0}
-.ledger td.item{font-weight:600}
-.ledger td.b{color:var(--red);white-space:nowrap}
-.ledger td.a{color:var(--teal);font-weight:700;white-space:nowrap}
-.ledger td.how{color:var(--ink-2)}
+/* Before/after bar */
+.ba{margin-top:18px;display:grid;gap:8px}
+.ba-row{display:grid;grid-template-columns:44px 1fr 64px;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+.ba-bar{height:10px;border-radius:6px;background:var(--surface-2);overflow:hidden}
+.ba-bar i{display:block;height:100%;border-radius:6px}
+.ba-row .v{text-align:right;font-weight:700;color:var(--text);font-variant-numeric:tabular-nums}
 
-/* 자기소개 */
-.intro{display:grid;gap:0}
-.intro article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;padding:28px 0;border-bottom:1px solid var(--rule)}
-.intro article:first-child{padding-top:0}
-.intro .topic{font-size:14px;color:var(--ink-3)}
-.intro h3{font-family:"Hahmlet",serif;font-weight:700;font-size:20px;line-height:1.5;margin-top:4px}
-.intro p{color:var(--ink-2);max-width:38em}
-.intro p.will{margin-top:12px;color:var(--ink);padding-left:14px;border-left:3px solid var(--teal)}
+/* Timeline */
+.timeline{position:relative;display:grid;gap:20px}
+.job{display:grid;grid-template-columns:200px 1fr;gap:28px;background:var(--surface);border:1px solid var(--line);
+  border-radius:16px;padding:28px;box-shadow:var(--shadow)}
+.job .meta .period{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+.job .meta .client{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:6px;
+  background:var(--accent-soft);color:var(--accent)}
+.job .meta .org{margin-top:12px;font-size:13px;color:var(--faint);line-height:1.6}
+.job h3{font-size:20px;font-weight:700;letter-spacing:-.01em}
+.job .role{margin-top:10px;color:var(--muted);font-size:14.5px;padding-left:18px}
+.job .role li{margin:2px 0}
+.ach{margin-top:20px;display:grid;gap:12px}
+.ach-item{background:var(--surface-2);border-radius:12px;padding:14px 16px}
+.ach-item b{display:block;font-size:15px;margin-bottom:4px}
+.ach-item p{font-size:14px;color:var(--muted)}
+.ach-item .hl{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:700;color:var(--good);
+  background:color-mix(in srgb,var(--good) 12%,transparent);padding:2px 8px;border-radius:6px}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.stack span{font-size:12.5px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;padding:3px 8px;border-radius:6px;
+  border:1px solid var(--line);color:var(--muted)}
+details.collab{margin-top:16px;font-size:14px;color:var(--muted)}
+details.collab summary{cursor:pointer;font-weight:600;color:var(--text);list-style:none}
+details.collab summary::-webkit-details-marker{display:none}
+details.collab summary::before{content:"+ ";color:var(--accent)}
+details.collab[open] summary::before{content:"− "}
+details.collab ul{margin-top:8px;padding-left:18px}
 
-/* 경력 */
-.job{display:grid;grid-template-columns:180px minmax(0,1fr);gap:32px;padding:32px 0;border-bottom:1px solid var(--rule)}
-.job:first-of-type{padding-top:0}
-.job .when{font-weight:600}
-.job .client{margin-top:4px;color:var(--teal);font-weight:600;font-size:15px}
-.job .org{margin-top:10px;font-size:13.5px;color:var(--ink-3);line-height:1.65}
-.job h3{font-family:"Hahmlet",serif;font-weight:700;font-size:21px;line-height:1.45}
-.job .role{margin-top:8px;color:var(--ink-2);font-size:15px}
-.job ul.out{list-style:none;margin-top:18px;display:grid;gap:12px}
-.job ul.out li{padding-left:16px;position:relative;font-size:15px;color:var(--ink-2);max-width:42em}
-.job ul.out li::before{content:"";position:absolute;left:0;top:.75em;width:6px;height:6px;background:var(--teal)}
-.job ul.out b{color:var(--ink);font-weight:600}
-.job ul.out em{font-style:normal;color:var(--teal);font-weight:600}
-.job .tech{margin-top:16px;font-size:14px;color:var(--ink-3)}
-.job details{margin-top:10px;font-size:14px;color:var(--ink-2)}
-.job summary{cursor:pointer;color:var(--ink);font-weight:500;width:fit-content}
-.job details ul{margin-top:6px;padding-left:20px}
+/* Skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skill h4{font-size:14px;font-weight:700;color:var(--faint);letter-spacing:.04em;margin-bottom:12px}
+.skill .chips{display:flex;flex-wrap:wrap;gap:8px}
+.skill .chips span{font-size:14px;padding:6px 12px;border-radius:8px;background:var(--surface);border:1px solid var(--line)}
+.domain{margin-top:28px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.domain div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;font-size:14px}
+.domain div b{display:block;font-size:15px;margin-bottom:4px}
+.domain div span{color:var(--muted)}
 
-/* 기술 */
-.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
-.skills dl{display:grid;grid-template-columns:120px 1fr;gap:12px 20px;padding:18px 0;border-bottom:1px solid var(--rule)}
-.skills dt{font-weight:600}
-.skills dd{color:var(--ink-2)}
+footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--faint);font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
-footer{border-top:1px solid var(--rule);padding:32px 0 48px;font-size:14px;color:var(--ink-3)}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+/* Reveal */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
-/* 반응형 */
-@media (max-width:820px){
-  .intro article,.job{grid-template-columns:1fr;gap:12px}
+/* Responsive */
+@media (max-width:860px){
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .cards{grid-template-columns:1fr}
+  .job{grid-template-columns:1fr;gap:16px}
   .skills{grid-template-columns:1fr}
-  .ledger thead{display:none}
-  .ledger,.ledger tbody,.ledger tr,.ledger td{display:block}
-  .ledger tr{padding:16px 0;border-bottom:1px solid var(--rule)}
-  .ledger td{border:0;padding:0}
-  .ledger td.b,.ledger td.a{display:inline}
-  .ledger td.b{margin-right:16px}
-  .ledger td.b::before{content:"이전 ";color:var(--ink-3);font-weight:400}
-  .ledger td.a::before{content:"이후 ";color:var(--ink-3);font-weight:400}
-  .ledger td.how{margin-top:4px;font-size:14px}
+  .domain{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:560px){
   .wrap{padding:0 16px}
-  .top nav{gap:14px}
-  .hero{padding:48px 0 40px}
-  .run{padding:20px 16px 18px}
-  .chart{grid-template-columns:1fr}
-  .chart .grp{margin-bottom:6px}
-  .axis{grid-column:1}
-  .skills dl{grid-template-columns:1fr;gap:4px}
+  .links a:not(.keep){display:none}
+  header.hero{padding:56px 0 40px}
+  .metric{padding:16px}.metric .num{font-size:24px}
+  .card,.job{padding:20px}
+  .domain{grid-template-columns:1fr}
 }
-@media print{
-  .top{position:static}
-  .job details{display:block}
-  section{break-inside:avoid-page}
-}
+@media print{nav,.theme-btn{display:none}.rv{opacity:1;transform:none}section{break-inside:avoid}}
 </style>
 </head>
 <body>
 
-<header class="top">
+<nav>
   <div class="wrap">
-    <a class="name" href="#main">CHOO</a>
-    <nav aria-label="페이지 목차">
-      <a href="#results">성과</a>
-      <a href="#intro">자기소개</a>
-      <a href="#career">경력</a>
+    <a href="#top" class="logo">CHOO<span>.</span></a>
+    <div class="links">
+      <a href="#about">소개</a>
+      <a href="#experience" class="keep">경력</a>
       <a href="#skills">기술</a>
-    </nav>
+      <button class="theme-btn" id="themeBtn" aria-label="테마 전환">◐</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="eyebrow">금융권 백엔드 개발자 · 8년차</span>
+    <h1>대량 거래 데이터를 <em>빠르고 정확하게</em><br>처리하는 개발자입니다.</h1>
+    <p class="lead">기업은행·광주은행 펀드 시스템을 약 8년간 개발·운영하며 대용량 처리 구조를 개선하고, 처리 전후 건수·금액 대사로 데이터 정합성을 지켜 왔습니다.</p>
+    <div class="tags">
+      <span class="tag">펀드 설정·해지·결산</span>
+      <span class="tag">EAI 전문 연계</span>
+      <span class="tag">대용량 배치 성능 개선</span>
+      <span class="tag">데이터 정합성 검증</span>
+    </div>
+
+    <div class="metrics">
+      <div class="metric rv"><div class="num">5h → 2h</div><div class="lbl">MMF 결산 처리 시간<br>(16만 건+, 60% 이상 향상)</div></div>
+      <div class="metric rv"><div class="num">50<small>%↓</small></div><div class="lbl">피크타임 응답 지연<br>(인터페이스 구조 분리)</div></div>
+      <div class="metric rv"><div class="num">30 → 5<small>분</small></div><div class="lbl">결산 데이터 등록 시간<br>(RPA 연계 자동화)</div></div>
+      <div class="metric rv"><div class="num">10<small>%↑</small></div><div class="lbl">대면 펀드 가입률<br>(로보어드바이저 추천 서비스)</div></div>
+    </div>
   </div>
 </header>
 
-<main id="main">
-<div class="hero">
+<section id="about">
   <div class="wrap">
-    <p class="who">금융권 펀드 시스템 백엔드 개발자, 8년차</p>
-    <h1>16만 건을 열 갈래로 나눠, 5시간 걸리던 결산을 2시간 안에 끝냈습니다.</h1>
-    <p class="lead">기업은행과 광주은행 펀드 시스템을 약 8년간 개발하고 운영했습니다. 대량 거래 데이터를 빠르게 처리하는 구조를 만들고, 처리 전후 건수와 금액을 맞춰 보는 대사로 정확성을 지킵니다.</p>
+    <div class="sec-head"><span class="no">01</span><h2>About</h2></div>
+    <div class="cards">
 
-    <figure class="run" aria-label="MMF 결산 처리 시간 비교: 단일 프로세스 5시간 이상, 10개 병렬 프로세스 2시간 이내">
-      <figcaption>기업은행 MMF 결산 배치 <span>16만 건 이상</span></figcaption>
-      <div class="chart" aria-hidden="true">
-        <div class="grp"><b>이전</b>단일 프로세스</div>
-        <div class="track before"><span class="bar"><span class="val">5시간+</span></span></div>
-
-        <div class="grp"><b>개선</b>병렬 프로세스 10개</div>
-        <div class="track after">
-          <span class="bar" style="width:38%"></span>
-          <span class="bar" style="width:40%"></span>
-          <span class="bar" style="width:36%"></span>
-          <span class="bar" style="width:39%"></span>
-          <span class="bar" style="width:37%"></span>
-          <span class="bar" style="width:40%"></span>
-          <span class="bar" style="width:35%"></span>
-          <span class="bar" style="width:38%"></span>
-          <span class="bar" style="width:39%"></span>
-          <span class="bar" style="width:36%"></span>
-          <span class="mark"><span>2시간 이내</span></span>
+      <article class="card rv">
+        <div class="kicker">지원동기</div>
+        <h3>대량 거래 처리 경험을 데이터의 정확성으로 연결합니다</h3>
+        <p>기업은행 MMF 결산에서 16만 건 이상을 C 기반 단일 프로세스로 처리해 5시간 이상 걸리던 문제를 분석했습니다. 데이터 건수와 범위를 기준으로 작업을 나눠 10개 병렬 프로세스로 재설계했고, 병렬 처리 중 생길 수 있는 금액 불일치를 막기 위해 처리 전후 대사 로직을 추가했습니다.</p>
+        <div class="ba" aria-label="결산 처리 시간 비교">
+          <div class="ba-row"><span>이전</span><div class="ba-bar"><i style="width:100%;background:var(--bad)"></i></div><span class="v">5시간+</span></div>
+          <div class="ba-row"><span>개선</span><div class="ba-bar"><i style="width:40%;background:var(--good)"></i></div><span class="v">2시간 내</span></div>
         </div>
-
-        <div class="axis"><span>0</span><span>1시간</span><span>2시간</span><span>3시간</span><span>4시간</span><span>5시간</span></div>
-      </div>
-      <div class="recon">
-        <span>데이터 건수와 범위 기준으로 작업 분할, Oracle 인덱스 튜닝</span>
-        <span class="ok">처리 전후 건수·금액 대사 일치 확인</span>
-      </div>
-    </figure>
-  </div>
-</div>
-
-<section id="results">
-  <div class="wrap">
-    <h2>주요 성과</h2>
-    <table class="ledger">
-      <thead><tr><th>개선 항목</th><th>이전</th><th>이후</th><th>방법</th></tr></thead>
-      <tbody>
-        <tr><td class="item">MMF 결산 처리 시간</td><td class="b">5시간 이상</td><td class="a">2시간 이내</td><td class="how">단일 프로세스를 10개 병렬 구조로 재설계하고 인덱스 튜닝</td></tr>
-        <tr><td class="item">피크타임 응답 지연</td><td class="b">EAI 타임아웃 빈발</td><td class="a">50% 이상 감소</td><td class="how">대량 조회는 배치로 만든 파일로, 실시간 정보만 EAI로 분리</td></tr>
-        <tr><td class="item">결산 데이터 등록</td><td class="b">30분</td><td class="a">5분 이내</td><td class="how">결산 정보 등록 자동화와 RPA 연계로 재처리 감소</td></tr>
-        <tr><td class="item">대면 펀드 가입률</td><td class="b">전월</td><td class="a">10% 이상 상승</td><td class="how">로보어드바이저 기반 맞춤형 펀드 추천 서비스 구축</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section id="intro">
-  <div class="wrap">
-    <h2>자기소개</h2>
-    <div class="intro">
-      <article>
-        <div><p class="topic">지원동기</p><h3>대량 거래 처리 경험을 데이터의 정확성으로 연결합니다</h3></div>
-        <div>
-          <p>MMF 결산이 5시간 넘게 걸린 원인은 C 기반 단일 프로세스가 데이터를 차례대로 처리하는 구조였습니다. 건수와 범위로 작업을 나눠 10개 병렬 프로세스로 재설계했고, 병렬 처리 중 생길 수 있는 금액 불일치를 막으려고 처리 전후 대사 로직을 더했습니다.</p>
-          <p class="will">처리 흐름을 분석해 효율을 높이고, 처리 전후 건수와 금액을 검증해 정합성을 확보하겠습니다.</p>
-        </div>
+        <p class="so">→ 처리 흐름을 분석해 효율을 높이고, <b>처리 전후 건수·금액 검증</b>으로 정합성을 확보하겠습니다.</p>
       </article>
-      <article>
-        <div><p class="topic">직무 역량</p><h3>데이터 처리 방식을 나눠 피크타임 응답 지연을 절반 이상 줄였습니다</h3></div>
-        <div>
-          <p>마이데이터 채널 호출이 몰리며 EAI 타임아웃이 잦았습니다. 조회 특성과 실시간성 요구를 기준으로, 거래 내역과 계좌 정보 같은 대량 조회 데이터는 Java 정기 배치로 미리 만든 파일로 제공하고 실시간이 필요한 정보만 EAI로 조회하게 바꿨습니다.</p>
-          <p class="will">서비스가 느려지면 병목 구간부터 찾고, 데이터 특성에 맞는 처리 방식으로 부하를 줄이겠습니다.</p>
-        </div>
+
+      <article class="card rv">
+        <div class="kicker">직무 역량</div>
+        <h3>데이터 처리 방식 분리로 피크타임 응답 지연 50% 이상 감소</h3>
+        <p>마이데이터 채널 호출이 몰리며 EAI 타임아웃이 잦았습니다. 조회 특성과 실시간성 요구를 기준으로 처리 방식을 나눠, 거래 내역·계좌 정보 같은 대량 조회 데이터는 Java 정기 배치로 미리 만든 파일로 제공하고, 실시간이 필요한 정보만 EAI로 조회하도록 인터페이스를 바꿨습니다.</p>
+        <p class="so">→ 서비스 지연 시 <b>병목 구간을 찾아</b> 데이터 특성에 맞는 처리 방식으로 부하를 줄이겠습니다.</p>
       </article>
-      <article>
-        <div><p class="topic">강점</p><h3>시스템 간 연결 방식을 설계합니다</h3></div>
-        <div>
-          <p>로보어드바이저 추천 서비스를 스마트뱅킹과 연계할 때, 빠르지만 상대 DB 구조에 묶이는 DB to DB 대신 표준 전문으로 독립성을 지키는 EAI 전문 방식을 제안했습니다. 송수신 구조와 유효성 검증 로직을 구현했고, 오픈 후 연계 장애 없이 운영했습니다.</p>
-          <p class="will">연계 방식별 특성을 따져 유지보수와 확장을 고려한 구조를 설계하겠습니다.</p>
-        </div>
+
+      <article class="card rv">
+        <div class="kicker">강점</div>
+        <h3>시스템 간 연결 방식을 설계하는 개발자</h3>
+        <p>광주은행 로보어드바이저 추천 서비스를 스마트뱅킹과 연계할 때, 빠르지만 상대 DB 구조에 의존하는 DB to DB 대신 표준 전문으로 독립성을 확보하는 EAI 전문 통신 방식을 제안했습니다. 전문 송수신 구조와 데이터 유효성 검증 로직을 구현해 오픈 후 연계 장애 없이 서비스를 제공했습니다.</p>
+        <p class="so">→ 연계 방식별 특성을 분석해 <b>유지보수와 확장을 고려한 구조</b>를 설계하겠습니다.</p>
       </article>
-      <article>
-        <div><p class="topic">의사소통</p><h3>데이터 정의를 조율합니다</h3></div>
-        <div>
-          <p>펀드 대면 녹취 시스템 오픈 직전 PM 인사 발령으로 공백이 생기자, 진행 내역과 미해결 이슈를 정리해 후임 PM에게 넘기고 늦어진 개발에 직접 투입됐습니다. 개발자와 현업이 데이터 항목을 다르게 이해한 문제도 양쪽 정의를 확인해 조율했고, 계획된 기한 안에 오픈했습니다.</p>
-          <p class="will">업무 기준과 데이터 정의를 먼저 확인해 요구사항 오해로 인한 재작업을 줄이겠습니다.</p>
-        </div>
+
+      <article class="card rv">
+        <div class="kicker">의사소통</div>
+        <h3>데이터 정의를 조율하는 개발자</h3>
+        <p>펀드 대면 녹취 시스템 오픈 직전 PM 인사 발령으로 공백이 생겼을 때, 진행 내역과 미해결 이슈를 정리해 후임 PM에게 넘기고 진척이 늦은 업무에 직접 투입됐습니다. 테스트 중 개발자와 현업이 데이터 항목을 다르게 이해한 문제도 양측 정의를 확인해 조율했고, 계획된 기한 내에 오픈했습니다.</p>
+        <p class="so">→ 업무 기준과 데이터 정의를 확인해 <b>요구사항 오해로 인한 재작업</b>을 줄이겠습니다.</p>
       </article>
+
     </div>
   </div>
 </section>
 
-<section id="career">
+<section id="experience">
   <div class="wrap">
-    <h2>경력</h2>
+    <div class="sec-head"><span class="no">02</span><h2>Experience</h2></div>
+    <div class="timeline">
 
-    <article class="job">
-      <div>
-        <p class="when">2022.06 – 현재</p>
-        <p class="client">기업은행</p>
-        <p class="org">코아뱅크 프리랜서 대리 (2026.09–)<br>밥텍 프리랜서 대리 (2024.03–2026.08)<br>다음정보시스템즈 프리랜서 대리 (2022.06–2024.03)</p>
-      </div>
-      <div>
-        <h3>기업은행 펀드시스템 개발 및 운영</h3>
-        <p class="role">펀드 설정, 해지, 결산과 환매, 지급 업무 운영 및 개발. 예탁결제원 연계 데이터 관리, 외납세액 공제 대응, 계정계 EAI 송수신 전문 설계, 외부기관 보고서 자료 추출.</p>
-        <ul class="out">
-          <li><b>MMF 결산 성능 개선.</b> 16만 건 이상을 처리하던 단일 프로세스를 10개 멀티 프로세스 병렬 구조로 바꾸고 Oracle 인덱스 튜닝과 배치 재설계 진행. <em>5시간 이상에서 2시간 이내로</em></li>
-          <li><b>인터페이스 구조 개선으로 장애 최소화.</b> 특정 시간 거래 집중으로 늘어난 테이블 I/O와 타임아웃을 대용량 조회 거래와 실시간 거래 분리로 해결. <em>응답 지연 50% 이상 개선</em></li>
-          <li><b>결산 데이터 등록 자동화.</b> 결산 정보 등록 자동화와 RPA 연계로 결산 오류를 미리 막고 재처리 건수 감소. <em>30분에서 5분 이내로</em></li>
-          <li><b>외납세액 결산 처리 전산화.</b> 재투자, 현금 분배, 상환 결산에서 산출된 외납세액 기반 세금 차감 로직을 결산 유형별로 구현.</li>
-        </ul>
-        <p class="tech">Java, Spring Framework, Oracle, SQL, Pro*C, Unix Shell Script, XPlatform</p>
-        <details><summary>협업한 곳</summary><ul>
-          <li>제로인 외부기관 인프라 담당자와 파일 연계</li>
-          <li>기업은행 IT금융개발부 정산팀 전문 연계</li>
-          <li>기업은행 자산관리사업부(현업) 요구사항 분석</li>
-          <li>금융투자협회, 국세청 등 대외 보고서 요건 협의</li>
-        </ul></details>
-      </div>
-    </article>
+      <article class="job rv">
+        <div class="meta">
+          <div class="period">2022.06 – 현재</div>
+          <span class="client">기업은행</span>
+          <div class="org">코아뱅크 프리랜서 대리 (2026.09–)<br>밥텍 프리랜서 대리 (2024.03–2026.08)<br>다음정보시스템즈 프리랜서 대리 (2022.06–2024.03)</div>
+        </div>
+        <div>
+          <h3>기업은행 펀드시스템 개발 및 운영</h3>
+          <ul class="role">
+            <li>펀드 설정·해지·결산, 환매·지급 업무 운영 및 개발</li>
+            <li>예탁결제원 연계 설정·해지·결산 데이터 관리</li>
+            <li>결산(재투자/현금 분배/상환) 외납세액 공제 대응 개발</li>
+            <li>펀드 계정계 EAI 인터페이스 송수신 전문 설계, 외부기관 보고서 자료 추출</li>
+          </ul>
+          <div class="ach">
+            <div class="ach-item"><b>펀드 MMF 결산 성능 대폭 개선</b><p>16만 건 이상을 처리하던 단일 프로세스를 10개 멀티 프로세스 병렬 구조로 바꾸고, Oracle 인덱스 튜닝과 배치 재설계를 진행</p><span class="hl">5시간+ → 2시간 이내 (60%+ 향상)</span></div>
+            <div class="ach-item"><b>인터페이스 구조 개선을 통한 장애 최소화</b><p>특정 시간 거래 집중으로 인한 테이블 I/O 증가와 타임아웃을 대용량 조회 거래·실시간 거래 인터페이스 분리로 해결</p><span class="hl">응답 지연 50% 이상 개선</span></div>
+            <div class="ach-item"><b>결산 데이터 등록 프로세스 자동화</b><p>펀드 결산 정보 등록 자동화와 RPA 연계로 결산 오류 사전 차단, 재처리 건수 감소</p><span class="hl">30분 → 5분 이내</span></div>
+            <div class="ach-item"><b>외납세액 결산 처리 로직 전산화</b><p>재투자·현금 분배·상환 결산에서 산출된 외납세액 기반 세금 차감 로직을 구현하고 결산 유형별 세금 처리를 반영해 세무 처리 안정성 강화</p></div>
+          </div>
+          <div class="stack"><span>Java</span><span>Spring</span><span>Oracle</span><span>SQL</span><span>Pro*C</span><span>Unix Shell</span><span>XPlatform</span></div>
+          <details class="collab"><summary>협업</summary><ul>
+            <li>제로인 외부기관 인프라 담당자와 파일 연계</li>
+            <li>기업은행 IT금융개발부 정산팀 전문 연계</li>
+            <li>기업은행 자산관리사업부(현업) 요구사항 분석</li>
+            <li>금융투자협회·국세청 등 대외 보고서 요건 협의</li>
+          </ul></details>
+        </div>
+      </article>
 
-    <article class="job">
-      <div>
-        <p class="when">2022.06 – 2024.04</p>
-        <p class="client">기업은행</p>
-        <p class="org">밥텍 프리랜서 대리<br>다음정보시스템즈 프리랜서 대리</p>
-      </div>
-      <div>
-        <h3>기업은행 퇴직연금 펀드 시스템 개발 및 운영</h3>
-        <p class="role">퇴직연금 펀드 설정, 해지, 결산 시스템 개발 및 운영. 계정계 EAI 전문 연계, 예탁원 자료 생성 당일 미처리 내역 검증 프로세스 구축.</p>
-        <ul class="out">
-          <li><b>위험등급 변경 확인 자동화.</b> 당행, 한국펀드평가, 제로인 등에서 받은 위험등급 데이터를 수기로 처리하던 방식을 자동화해 운영 리스크를 줄이고 검증 프로세스 정착.</li>
-          <li><b>예탁원 자료 검증 화면 신설.</b> 미처리 내역을 실시간으로 검증하고 RPA와 연계 처리해 데이터 정합성 보장.</li>
-        </ul>
-        <p class="tech">Java, Spring Framework, Oracle SQL, Pro*C, Unix Shell Script, XPlatform</p>
-        <details><summary>협업한 곳</summary><ul>
-          <li>한국펀드평가, 제로인 시스템 연동 부서와 송수신 레이아웃 협의</li>
-          <li>기업은행 퇴직연금부(현업) 개발 요구사항 분석</li>
-        </ul></details>
-      </div>
-    </article>
+      <article class="job rv">
+        <div class="meta">
+          <div class="period">2022.06 – 2024.04</div>
+          <span class="client">기업은행</span>
+          <div class="org">밥텍 프리랜서 대리<br>다음정보시스템즈 프리랜서 대리</div>
+        </div>
+        <div>
+          <h3>기업은행 퇴직연금 펀드 시스템 개발 및 운영</h3>
+          <ul class="role">
+            <li>퇴직연금 펀드 설정/해지/결산 시스템 개발 및 운영</li>
+            <li>퇴직연금 계정계 EAI 전문 연계, 외부기관 보고서 자료 추출</li>
+            <li>예탁원 자료 생성 당일 미처리 내역 검증 프로세스 구축</li>
+          </ul>
+          <div class="ach">
+            <div class="ach-item"><b>위험등급 변경 확인 자동화</b><p>당행·한국펀드평가·제로인 등 외부 기관 위험등급 데이터를 수기로 처리하던 방식을 자동화해 운영 리스크를 줄이고 검증 프로세스 정착</p></div>
+            <div class="ach-item"><b>예탁원 자료 검증 화면 신설</b><p>미처리 내역 실시간 검증과 RPA 연계 처리로 데이터 정합성 보장</p></div>
+          </div>
+          <div class="stack"><span>Java</span><span>Spring</span><span>Oracle SQL</span><span>Pro*C</span><span>Unix Shell</span><span>XPlatform</span></div>
+          <details class="collab"><summary>협업</summary><ul>
+            <li>한국펀드평가·제로인 시스템 연동 부서와 데이터 송수신 레이아웃 협의</li>
+            <li>기업은행 퇴직연금부(현업) 개발 요구사항 분석</li>
+          </ul></details>
+        </div>
+      </article>
 
-    <article class="job">
-      <div>
-        <p class="when">2020.04 – 2020.08</p>
-        <p class="client">광주은행</p>
-        <p class="org">티디엘 사원, 5개월</p>
-      </div>
-      <div>
-        <h3>금융소비자보호법 대응 펀드 대면 녹취 시스템 구축</h3>
-        <p class="role">녹취 시스템 도입 프로젝트 관리. 만 65세 이상 고령자와 고난도 펀드 가입자 대상 녹취 프로세스 수립, HTTPS 기반 펀드–녹취 시스템 실시간 인터페이스 설계.</p>
-        <ul class="out">
-          <li><b>법규 대응 녹취 시스템 구축.</b> 개정 금융소비자보호법에 맞춘 녹취 프로세스를 세우고 PM 공백 상황에서도 계획된 기한 안에 오픈.</li>
-          <li><b>대상별 녹취 판별 로직.</b> 고령자와 고난도 펀드 가입자를 판별해 가입 절차 적정성을 확보하고 불완전판매 예방.</li>
-          <li><b>녹취 솔루션 실시간 연계.</b> 솔루션 업체, 은행 내부 개발 부서와 협업하고 현업 UI/UX 테스트를 주도.</li>
-        </ul>
-        <p class="tech">Java, Spring Framework, HTTPS, Oracle, Unix/Linux</p>
-        <details><summary>협업한 곳</summary><ul>
-          <li>아이티레이(ITRay) 솔루션 엔지니어와 인프라 연동</li>
-          <li>광주은행 IT금융개발부 스마트뱅킹팀과 계정계 공통 인프라 전문 연계</li>
-          <li>광주은행 WM사업부(현업) UI/UX 테스트</li>
-        </ul></details>
-      </div>
-    </article>
+      <article class="job rv">
+        <div class="meta">
+          <div class="period">2018.01 – 2022.02</div>
+          <span class="client">광주은행</span>
+          <div class="org">티디엘 사원</div>
+        </div>
+        <div>
+          <h3>광주은행 펀드시스템 개발 및 운영</h3>
+          <ul class="role">
+            <li>펀드 신규/환매/사후관리 및 신규 프로세스 개발</li>
+            <li>투자 성향 데이터 계정계 단말 처리 (EAI 전문 연계)</li>
+            <li>로보어드바이저 포트폴리오 데이터 수신용 HTTPS 통신 연계 및 배치 개발</li>
+            <li>금융감독원 제출용 지역별 펀드 판매 현황 등 외부기관 보고서 작성</li>
+          </ul>
+          <div class="ach">
+            <div class="ach-item"><b>로보어드바이저 기반 맞춤형 펀드 추천 서비스 구축</b><p>자산운용사 데이터 적재 테이블 설계, 추천 상품·비중·수익률 적재 로직 구현, 고객 유형별 추천 로직과 스마트뱅킹 연계</p><span class="hl">전월 대비 대면 펀드 가입률 10%+ 상승</span></div>
+            <div class="ach-item"><b>펀드 관리시스템 고도화 프로젝트 품질·일정 관리</b><p>오류·진척·일정 등 산출물 관리, 유관 부서 협의와 테스트 점검표로 기능 검증, 오픈 후 오류 정리 및 개발자 간 조율로 안정적 오픈 지원</p></div>
+            <div class="ach-item"><b>펀드 사후관리 및 완전 판매 프로세스 구축</b><p>사후관리 업무 기반 완전 판매 프로세스와 결재 관리 기능 구현</p></div>
+          </div>
+          <div class="stack"><span>Java</span><span>JavaScript</span><span>jQuery</span><span>Spring</span><span>Oracle SQL</span><span>HTTPS</span><span>EAI</span><span>ReportDesigner</span></div>
+          <details class="collab"><summary>협업</summary><ul>
+            <li>쿼터백 테크놀로지(로보어드바이저 플랫폼) 통신 규격 인터페이스 연계</li>
+            <li>광주은행 공통 인프라팀 시스템 오픈 환경</li>
+            <li>광주은행 WM사업부 개발 요구사항 분석</li>
+          </ul></details>
+        </div>
+      </article>
 
-    <article class="job">
-      <div>
-        <p class="when">2018.01 – 2022.02</p>
-        <p class="client">광주은행</p>
-        <p class="org">티디엘 사원</p>
-      </div>
-      <div>
-        <h3>광주은행 펀드시스템 개발 및 운영</h3>
-        <p class="role">펀드 신규, 환매, 사후관리 개발. 투자 성향 데이터 EAI 전문 연계, 로보어드바이저 포트폴리오 수신용 HTTPS 연계와 배치 개발, 금융감독원 제출 보고서 작성.</p>
-        <ul class="out">
-          <li><b>로보어드바이저 맞춤형 펀드 추천 서비스.</b> 자산운용사 데이터 적재 테이블 설계, 추천 상품과 비중, 수익률 적재 로직, 고객 유형별 추천 로직과 스마트뱅킹 연계. <em>대면 펀드 가입률 전월 대비 10% 이상 상승</em></li>
-          <li><b>펀드 관리시스템 고도화 품질·일정 관리.</b> 오류와 진척 관리, 테스트 점검표로 기능 검증, 오픈 후 오류 정리와 개발자 간 조율.</li>
-          <li><b>사후관리와 완전 판매 프로세스.</b> 사후관리 기반 완전 판매 프로세스와 결재 관리 기능 구현.</li>
-        </ul>
-        <p class="tech">Java, JavaScript, jQuery, Spring Framework, Oracle SQL, HTTPS, EAI, ReportDesigner</p>
-        <details><summary>협업한 곳</summary><ul>
-          <li>쿼터백 테크놀로지(로보어드바이저 플랫폼) 통신 규격 연계</li>
-          <li>광주은행 공통 인프라팀 시스템 오픈 환경</li>
-          <li>광주은행 WM사업부 개발 요구사항 분석</li>
-        </ul></details>
-      </div>
-    </article>
+      <article class="job rv">
+        <div class="meta">
+          <div class="period">2020.04 – 2020.08</div>
+          <span class="client">광주은행</span>
+          <div class="org">티디엘 사원 · 5개월</div>
+        </div>
+        <div>
+          <h3>금융소비자보호법 대응 펀드 대면 녹취 시스템 구축</h3>
+          <ul class="role">
+            <li>펀드 대면 녹취 시스템 도입 프로젝트 관리</li>
+            <li>만 65세 이상 고령자·고난도 펀드 가입자 대상 투자상담 녹취 프로세스 수립</li>
+            <li>HTTPS 기반 펀드–녹취 시스템 간 실시간 인터페이스 설계</li>
+          </ul>
+          <div class="ach">
+            <div class="ach-item"><b>금융소비자보호법 대응 대면 녹취 시스템 구축</b><p>개정 법규에 따른 녹취 프로세스 수립과 도입 프로젝트 관리로 법규 대응 체계 마련, 계획된 기한 내 오픈</p></div>
+            <div class="ach-item"><b>대상별 녹취 프로세스 구현</b><p>고령자·고난도 펀드 가입자 녹취 대상 판별 로직으로 가입 절차 적정성 확보, 불완전판매 예방</p></div>
+            <div class="ach-item"><b>펀드 시스템–녹취 솔루션 실시간 인터페이스</b><p>솔루션 업체·은행 내부 개발 부서와 협업하고 현업 UI/UX 테스트를 주도해 연계 안정성과 업무 적합성 확보</p></div>
+          </div>
+          <div class="stack"><span>Java</span><span>Spring</span><span>HTTPS</span><span>Oracle</span><span>Unix/Linux</span></div>
+          <details class="collab"><summary>협업</summary><ul>
+            <li>아이티레이(ITRay) 솔루션 엔지니어와 인프라 연동</li>
+            <li>광주은행 IT금융개발부 스마트뱅킹팀과 계정계 공통 인프라 전문 연계</li>
+            <li>광주은행 WM사업부(현업) UI/UX 테스트</li>
+          </ul></details>
+        </div>
+      </article>
+
+    </div>
   </div>
 </section>
 
 <section id="skills">
   <div class="wrap">
-    <h2>기술과 업무 지식</h2>
-    <div class="skills">
-      <div>
-        <dl><dt>백엔드</dt><dd>Java, Spring Framework, Pro*C, Unix Shell Script</dd></dl>
-        <dl><dt>데이터</dt><dd>Oracle, SQL, 인덱스 튜닝, 대용량 배치 설계</dd></dl>
-        <dl><dt>연계와 화면</dt><dd>EAI 전문, HTTPS, RPA 연계, XPlatform, JavaScript, jQuery, ReportDesigner</dd></dl>
-      </div>
-      <div>
-        <dl><dt>펀드 업무</dt><dd>설정, 해지, 결산, 환매, 지급, 사후관리</dd></dl>
-        <dl><dt>세무와 결산</dt><dd>외납세액 공제, 재투자, 현금 분배, 상환</dd></dl>
-        <dl><dt>대외 연계</dt><dd>예탁결제원, 제로인, 한국펀드평가</dd></dl>
-        <dl><dt>규제 대응</dt><dd>금융소비자보호법, 금융감독원과 금융투자협회 보고</dd></dl>
-      </div>
+    <div class="sec-head"><span class="no">03</span><h2>Skills</h2></div>
+    <div class="skills rv">
+      <div class="skill"><h4>BACKEND</h4><div class="chips"><span>Java</span><span>Spring Framework</span><span>Pro*C</span><span>Unix Shell Script</span></div></div>
+      <div class="skill"><h4>DATA</h4><div class="chips"><span>Oracle</span><span>SQL</span><span>인덱스 튜닝</span><span>배치 설계</span></div></div>
+      <div class="skill"><h4>INTEGRATION · UI</h4><div class="chips"><span>EAI 전문</span><span>HTTPS</span><span>RPA 연계</span><span>XPlatform</span><span>JavaScript / jQuery</span><span>ReportDesigner</span></div></div>
+    </div>
+    <div class="domain rv">
+      <div><b>펀드 업무</b><span>설정·해지·결산, 환매·지급, 사후관리</span></div>
+      <div><b>세무·결산</b><span>외납세액 공제, 재투자·분배·상환</span></div>
+      <div><b>대외 연계</b><span>예탁결제원, 제로인, 한국펀드평가</span></div>
+      <div><b>규제 대응</b><span>금융소비자보호법, 금감원·금투협 보고</span></div>
     </div>
   </div>
 </section>
-</main>
 
 <footer>
   <div class="wrap">
-    <span>CHOO, 금융권 백엔드 개발자</span>
-    <a href="#main">맨 위로</a>
+    <span>© 2026 CHOO · 금융권 백엔드 개발자</span>
+    <a href="#top">맨 위로 ↑</a>
   </div>
 </footer>
 
+<script>
+(function(){
+  // Theme toggle
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  try{var saved=localStorage.getItem('theme'); if(saved) root.setAttribute('data-theme',saved);}catch(e){}
+  btn.addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+    var next=cur==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next);}catch(e){}
+  });
+
+  // Reveal on scroll
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('in')});}
+
+  // Active nav link
+  var links=document.querySelectorAll('.links a');
+  var secs=['about','experience','skills'].map(function(id){return document.getElementById(id)});
+  addEventListener('scroll',function(){
+    var y=scrollY+100, cur='';
+    secs.forEach(function(s){if(s.offsetTop<=y) cur=s.id});
+    links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+cur)});
+  },{passive:true});
+})();
+</script>
 </body>
 </html>
